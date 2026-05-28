@@ -1,0 +1,28 @@
+# Dependency folders
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Local databases
+backend/mockDb.json
+
+# Environment variables (Secrets)
+.env
+.env.local
+frontend/.env
+backend/.env
+
+# Build outputs
+frontend/dist/
+dist/
+
+# OS and Editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
